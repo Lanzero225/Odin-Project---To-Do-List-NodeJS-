@@ -1,11 +1,13 @@
 import "./styles.css";
 import { menu, buildMenu } from "./menu.js";
+import {buildHome} from "./home.js";
+import {buildContact} from "./contact.js";
 import odinImage from "./odin.png";
 
    
 
 document.addEventListener('DOMContentLoaded', () => {
-
+    loadHome();
 });
 
 document.getElementById("home-button").onclick = loadHome;
@@ -19,6 +21,9 @@ function clearContent(){
 
 function loadHome(){
     clearContent();
+    const mainDiv = document.getElementById("content");
+    console.log("EEE");
+    buildHome(mainDiv);
 }
 
 
@@ -32,4 +37,6 @@ function loadMenu(){
 
 function loadContact(){
     clearContent();
+    const mainDiv = document.getElementById("content");
+    buildContact(mainDiv);
 }

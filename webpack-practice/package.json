@@ -4,14 +4,15 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "build": "webpack",
+    "dev": "webpack serve --open",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
   "keywords": [],
   "author": "",
-  "homepage": "https://github.com/Lanzero225/Odin-Project---Restaurant",
+  "homepage": "https://lanzero225.github.io/Odin-Project---To-Do-List-NodeJS-",
+
   "license": "ISC",
   "devDependencies": {
     "css-loader": "^7.1.2",

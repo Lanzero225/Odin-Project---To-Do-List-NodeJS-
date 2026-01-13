@@ -1,6 +1,4 @@
 
-//Setting the movie
-
 class MenuItem{
     constructor(name, description, price, category){
         this.name = name;
@@ -23,6 +21,17 @@ export const menu = [
 export function buildMenu(mainDiv){
     const menuContainer = document.createElement('div');
     menuContainer.classList.add("menu-div");
+
+        const header = document.createElement("div");
+    header.classList.add("menu-header");
+
+    const title = document.createElement("h1");
+    title.textContent = "Our Menu";
+    title.classList.add("title");
+
+    header.append(title);
+    mainDiv.append(header);
+
     menuContainer.innerHTML = `
       <div class="menu-column" id="main">
         <h2>Main Dishes</h2>
